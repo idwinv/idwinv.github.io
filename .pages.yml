@@ -1,0 +1,241 @@
+# Configuration de l'administration (Pages CMS).
+# Ce fichier décrit les formulaires. Il ne contient aucun contenu du site.
+
+media:
+  input: images
+  output: /images
+  categories: [image]
+  rename: safe
+  maxsize: 2MB
+
+content:
+  - name: matches
+    label: Matchs
+    type: file
+    path: data/matches.json
+    operations: { delete: false }
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{home_team} – {away_team} · {kickoff}"
+    fields:
+      - name: home_team
+        label: Équipe à domicile
+        type: reference
+        required: true
+        options: { collection: teams, value: "{code}", label: "{name}", search: "name,code" }
+      - name: away_team
+        label: Équipe à l'extérieur
+        type: reference
+        required: true
+        options: { collection: teams, value: "{code}", label: "{name}", search: "name,code" }
+      - name: round
+        label: Journée ou tour
+        description: "En anglais, par exemple : Round 1, Semi-final, Final."
+        type: string
+      - name: kickoff
+        label: Date et heure du match
+        description: "L'heure locale du lieu du match. Le site la convertit pour chaque visiteur."
+        type: date
+        required: true
+        options: { time: true, format: "yyyy-MM-dd'T'HH:mm", step: 300 }
+      - name: time_tbc
+        label: Heure pas encore connue
+        description: "Si activé, le site affiche « Time to be confirmed »."
+        type: boolean
+        default: false
+      - name: timezone
+        label: Fuseau horaire du lieu
+        description: "Choisissez la ville du même pays, ou celle qui a la même heure que le lieu du match."
+        type: select
+        required: true
+        options:
+          values:
+            - { value: UTC, label: UTC }
+            - { value: Africa/Algiers, label: Alger }
+            - { value: Africa/Cairo, label: Le Caire }
+            - { value: Africa/Casablanca, label: Casablanca }
+            - { value: Africa/Abidjan, label: "Abidjan, Dakar" }
+            - { value: Africa/Johannesburg, label: Johannesburg }
+            - { value: Africa/Lagos, label: "Lagos, Douala, Kinshasa" }
+            - { value: Africa/Nairobi, label: Nairobi }
+            - { value: Africa/Tunis, label: Tunis }
+            - { value: America/Argentina/Buenos_Aires, label: Buenos Aires }
+            - { value: America/Bogota, label: "Bogota, Lima" }
+            - { value: America/Chicago, label: Chicago }
+            - { value: America/Denver, label: Denver }
+            - { value: America/Los_Angeles, label: Los Angeles }
+            - { value: America/Mexico_City, label: Mexico }
+            - { value: America/New_York, label: New York }
+            - { value: America/Santiago, label: Santiago }
+            - { value: America/Sao_Paulo, label: São Paulo }
+            - { value: America/Toronto, label: "Toronto, Montréal" }
+            - { value: Asia/Bangkok, label: Bangkok }
+            - { value: Asia/Dubai, label: Dubaï }
+            - { value: Asia/Jakarta, label: Jakarta }
+            - { value: Asia/Karachi, label: Karachi }
+            - { value: Asia/Kolkata, label: "Delhi, Mumbai" }
+            - { value: Asia/Riyadh, label: "Riyad, Doha, Koweït" }
+            - { value: Asia/Seoul, label: Séoul }
+            - { value: Asia/Shanghai, label: "Pékin, Shanghai" }
+            - { value: Asia/Singapore, label: Singapour }
+            - { value: Asia/Tokyo, label: Tokyo }
+            - { value: Australia/Perth, label: Perth }
+            - { value: Australia/Sydney, label: Sydney }
+            - { value: Europe/Athens, label: Athènes }
+            - { value: Europe/Istanbul, label: Istanbul }
+            - { value: Europe/Lisbon, label: Lisbonne }
+            - { value: Europe/London, label: Londres }
+            - { value: Europe/Moscow, label: Moscou }
+            - { value: Europe/Paris, label: "Paris, Bruxelles, Madrid, Rome, Berlin" }
+            - { value: Pacific/Auckland, label: Auckland }
+      - name: venue
+        label: Stade ou salle
+        type: string
+      - name: city
+        label: Ville et pays
+        description: "En anglais, par exemple : Casablanca, Morocco."
+        type: string
+      - name: home_score
+        label: Score domicile
+        description: "Laissez vide avant le match. Dès que les deux scores sont remplis, le match passe dans « Results »."
+        type: number
+        options: { min: 0 }
+      - name: away_score
+        label: Score extérieur
+        type: number
+        options: { min: 0 }
+      - name: status
+        label: Statut
+        type: select
+        default: scheduled
+        options:
+          values:
+            - { value: scheduled, label: Normal }
+            - { value: postponed, label: Reporté }
+            - { value: cancelled, label: Annulé }
+      - name: note
+        label: Remarque (facultatif)
+        description: "En anglais, par exemple : After extra time."
+        type: string
+
+  - name: teams
+    label: Équipes
+    type: file
+    path: data/teams.json
+    operations: { delete: false }
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{name} ({code})"
+    fields:
+      - name: code
+        label: Code de l'équipe
+        description: "Unique et définitif : les matchs s'en servent pour retrouver l'équipe. Exemple : ATL-SEN."
+        type: string
+        required: true
+        pattern: { regex: "^[A-Z0-9-]{2,12}$", message: "Majuscules, chiffres et tirets uniquement, 2 à 12 caractères." }
+      - name: name
+        label: Nom de l'équipe
+        type: string
+        required: true
+      - name: club
+        label: Club
+        type: reference
+        required: true
+        options: { collection: clubs, value: "{code}", label: "{name}", search: "name,code" }
+      - name: category
+        label: Championnat
+        description: "Le même que celui du club, par exemple : Ligue 1."
+        type: string
+      - name: coach
+        label: Entraîneur (facultatif)
+        type: string
+      - name: description
+        label: Présentation en anglais (facultatif)
+        type: text
+
+  - name: clubs
+    label: Clubs
+    type: file
+    path: data/clubs.json
+    operations: { delete: false }
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{name} ({code})"
+    fields:
+      - name: code
+        label: Code du club
+        description: "Unique et définitif : les équipes s'en servent pour retrouver le club. 3 lettres, exemple : ATL."
+        type: string
+        required: true
+        pattern: { regex: "^[A-Z0-9]{2,4}$", message: "2 à 4 majuscules ou chiffres, sans espace." }
+      - name: name
+        label: Nom du club
+        type: string
+        required: true
+      - name: league
+        label: Championnat
+        description: "Écrit toujours de la même façon, par exemple : Ligue 1."
+        type: string
+      - name: country
+        label: Pays (en anglais)
+        type: string
+        required: true
+      - name: city
+        label: Ville
+        type: string
+      - name: founded
+        label: Année de création
+        type: number
+        options: { min: 1800, max: 2100 }
+      - name: logo
+        label: Logo
+        description: "PNG ou SVG à fond transparent. Sans logo, le site dessine un fanion aux couleurs du club."
+        type: image
+      - name: primary_color
+        label: Couleur principale
+        type: color
+      - name: secondary_color
+        label: Couleur secondaire
+        type: color
+      - name: website
+        label: Site web du club
+        description: "Adresse complète, avec https://"
+        type: string
+      - name: description
+        label: Présentation (en anglais)
+        type: text
+
+  - name: site
+    label: Réglages du site
+    type: file
+    path: data/site.json
+    operations: { delete: false }
+    fields:
+      - { name: name, label: Nom complet de la ligue, type: string, required: true }
+      - { name: short_name, label: Sigle, type: string, required: true }
+      - { name: season, label: Saison, type: string }
+      - { name: tagline, label: Phrase d'accueil (en anglais), type: string }
+      - { name: about_title, label: Titre de la présentation, type: string }
+      - name: about_text
+        label: Texte de présentation (en anglais)
+        description: "Laissez une ligne vide entre deux paragraphes."
+        type: text
+      - { name: disclaimer, label: Mention d'indépendance (bas de page), type: text }
+      - { name: logo, label: Logo de la ligue, type: image }
+      - { name: primary_color, label: Couleur principale, type: color }
+      - { name: accent_color, label: Couleur d'accent, type: color }
+      - { name: contact_email, label: E-mail de contact public (facultatif), type: string }
+      - name: social_links
+        label: Réseaux sociaux
+        type: object
+        list: true
+        fields:
+          - { name: label, label: "Nom, par exemple Instagram", type: string, required: true }
+          - { name: url, label: "Adresse complète, avec https://", type: string, required: true }
+      - name: show_sample_notice
+        label: Afficher le bandeau « sample data »
+        description: "À désactiver une fois vos vraies données saisies."
+        type: boolean
