@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ICA – International Club Association</title>
+  <meta name="description" content="Official website of the International Club Association (ICA): clubs, teams, upcoming matches and results.">
+  <meta property="og:title" content="ICA – International Club Association">
+  <meta property="og:description" content="Official website of the International Club Association (ICA): clubs, teams, upcoming matches and results.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="index">
+  <a class="skip" href="#main">Skip to content</a>
+  <p id="sample-notice" class="notice" hidden>Preview: the clubs, teams and matches on this site are sample data.</p>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Home">
+        <span id="brand-logo"></span>
+        <strong data-site="short_name">ICA</strong>
+      </a>
+      <nav aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="matches.html">Matches</a>
+        <a href="teams.html">Teams</a>
+        <a href="clubs.html">Clubs</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <h1 data-site="name">International Club Association</h1>
+        <p class="lead" data-site="tagline">Clubs from Ligue 1, Serie A, the Premier League and La Liga, in one association.</p>
+        <p class="actions">
+          <a class="button" href="matches.html">See all matches</a>
+          <a class="button outline" href="clubs.html">Meet the clubs</a>
+        </p>
+      </div>
+      <div id="bunting" class="bunting" aria-hidden="true"></div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Next matches</h2>
+          <a href="matches.html">All matches</a>
+        </div>
+        <div id="next-match"></div>
+        <ul id="upcoming" class="matches"></ul>
+      </div>
+    </section>
+
+    <section class="band tint">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Latest results</h2>
+          <a href="matches.html#results">All results</a>
+        </div>
+        <ul id="results" class="matches"></ul>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap about">
+        <h2 data-site="about_title">About the league</h2>
+        <div id="about-text"></div>
+      </div>
+    </section>
+
+    <section class="band brand-band">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Member clubs</h2>
+          <a href="clubs.html">All clubs</a>
+        </div>
+        <ul id="club-strip" class="club-strip"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong data-site="name">International Club Association</strong><br><span id="copyright"></span></p>
+      <p id="footer-links"></p>
+      <p id="disclaimer" data-site="disclaimer"></p>
+    </div>
+  </footer>
+
+  <noscript><p class="notice">Please turn on JavaScript to see the clubs, teams and matches.</p></noscript>
+  <script src="js/main.js"></script>
+</body>
+</html>

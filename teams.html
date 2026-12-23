@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teams – ICA</title>
+  <meta name="description" content="All teams competing in the International Club Association.">
+  <meta property="og:title" content="Teams – ICA">
+  <meta property="og:description" content="All teams competing in the International Club Association.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="teams">
+  <a class="skip" href="#main">Skip to content</a>
+  <p id="sample-notice" class="notice" hidden>Preview: the clubs, teams and matches on this site are sample data.</p>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Home">
+        <span id="brand-logo"></span>
+        <strong data-site="short_name">ICA</strong>
+      </a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="matches.html">Matches</a>
+        <a href="teams.html" aria-current="page">Teams</a>
+        <a href="clubs.html">Clubs</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <h1>Teams</h1>
+        <p class="lead">Every team in the association, by league.</p>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <p class="filter">
+          <label for="category-filter">League</label>
+          <select id="category-filter"><option value="">All leagues</option></select>
+        </p>
+        <ul id="team-list" class="team-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong data-site="name">International Club Association</strong><br><span id="copyright"></span></p>
+      <p id="footer-links"></p>
+      <p id="disclaimer" data-site="disclaimer"></p>
+    </div>
+  </footer>
+
+  <noscript><p class="notice">Please turn on JavaScript to see the clubs, teams and matches.</p></noscript>
+  <script src="js/main.js"></script>
+</body>
+</html>

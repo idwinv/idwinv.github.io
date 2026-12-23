@@ -1,0 +1,258 @@
+[
+  {
+    "code": "PSG",
+    "name": "Paris Saint-Germain",
+    "club": "PSG",
+    "category": "Ligue 1",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "OM",
+    "name": "Marseille",
+    "club": "OM",
+    "category": "Ligue 1",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "PFC",
+    "name": "Paris FC",
+    "club": "PFC",
+    "category": "Ligue 1",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "OL",
+    "name": "Lyon",
+    "club": "OL",
+    "category": "Ligue 1",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "ASM",
+    "name": "AS Monaco",
+    "club": "ASM",
+    "category": "Ligue 1",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "LIL",
+    "name": "LOSC Lille",
+    "club": "LIL",
+    "category": "Ligue 1",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "NIC",
+    "name": "OGC Nice",
+    "club": "NIC",
+    "category": "Ligue 1",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "RCL",
+    "name": "RC Lens",
+    "club": "RCL",
+    "category": "Ligue 1",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "INT",
+    "name": "Inter Milan",
+    "club": "INT",
+    "category": "Serie A",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "JUV",
+    "name": "Juventus",
+    "club": "JUV",
+    "category": "Serie A",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "FIO",
+    "name": "Fiorentina",
+    "club": "FIO",
+    "category": "Serie A",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "COM",
+    "name": "Como 1907",
+    "club": "COM",
+    "category": "Serie A",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "ATA",
+    "name": "Atalanta",
+    "club": "ATA",
+    "category": "Serie A",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "NAP",
+    "name": "Napoli",
+    "club": "NAP",
+    "category": "Serie A",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "ROM",
+    "name": "AS Roma",
+    "club": "ROM",
+    "category": "Serie A",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "MIL",
+    "name": "AC Milan",
+    "club": "MIL",
+    "category": "Serie A",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "CHE",
+    "name": "Chelsea",
+    "club": "CHE",
+    "category": "Premier League",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "LIV",
+    "name": "Liverpool",
+    "club": "LIV",
+    "category": "Premier League",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "MUN",
+    "name": "Manchester United",
+    "club": "MUN",
+    "category": "Premier League",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "MCI",
+    "name": "Manchester City",
+    "club": "MCI",
+    "category": "Premier League",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "ARS",
+    "name": "Arsenal",
+    "club": "ARS",
+    "category": "Premier League",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "TOT",
+    "name": "Tottenham Hotspur",
+    "club": "TOT",
+    "category": "Premier League",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "HUL",
+    "name": "Hull City",
+    "club": "HUL",
+    "category": "Premier League",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "BHA",
+    "name": "Brighton",
+    "club": "BHA",
+    "category": "Premier League",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "BAR",
+    "name": "FC Barcelona",
+    "club": "BAR",
+    "category": "La Liga",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "RMA",
+    "name": "Real Madrid",
+    "club": "RMA",
+    "category": "La Liga",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "ATM",
+    "name": "Atletico Madrid",
+    "club": "ATM",
+    "category": "La Liga",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "ATH",
+    "name": "Athletic Bilbao",
+    "club": "ATH",
+    "category": "La Liga",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "RSO",
+    "name": "Real Sociedad",
+    "club": "RSO",
+    "category": "La Liga",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "VAL",
+    "name": "Valencia CF",
+    "club": "VAL",
+    "category": "La Liga",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "VIL",
+    "name": "Villarreal CF",
+    "club": "VIL",
+    "category": "La Liga",
+    "coach": "",
+    "description": ""
+  },
+  {
+    "code": "BET",
+    "name": "Real Betis",
+    "club": "BET",
+    "category": "La Liga",
+    "coach": "",
+    "description": ""
+  }
+]

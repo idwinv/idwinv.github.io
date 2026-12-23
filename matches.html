@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matches and results – ICA</title>
+  <meta name="description" content="Upcoming matches and results of the International Club Association: date, time, teams, venue and score.">
+  <meta property="og:title" content="Matches and results – ICA">
+  <meta property="og:description" content="Upcoming matches and results of the International Club Association: date, time, teams, venue and score.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="matches">
+  <a class="skip" href="#main">Skip to content</a>
+  <p id="sample-notice" class="notice" hidden>Preview: the clubs, teams and matches on this site are sample data.</p>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Home">
+        <span id="brand-logo"></span>
+        <strong data-site="short_name">ICA</strong>
+      </a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="matches.html" aria-current="page">Matches</a>
+        <a href="teams.html">Teams</a>
+        <a href="clubs.html">Clubs</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <h1>Matches</h1>
+        <p class="lead">Dates and times are shown for the venue, and in your own time zone.</p>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <p class="filter">
+          <label for="team-filter">Show matches for</label>
+          <select id="team-filter"><option value="">All teams</option></select>
+        </p>
+        <h2 id="upcoming-title">Upcoming matches</h2>
+        <ul id="upcoming" class="matches"></ul>
+      </div>
+    </section>
+
+    <section class="band tint" id="results-section">
+      <div class="wrap">
+        <h2>Results</h2>
+        <ul id="results" class="matches"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong data-site="name">International Club Association</strong><br><span id="copyright"></span></p>
+      <p id="footer-links"></p>
+      <p id="disclaimer" data-site="disclaimer"></p>
+    </div>
+  </footer>
+
+  <noscript><p class="notice">Please turn on JavaScript to see the clubs, teams and matches.</p></noscript>
+  <script src="js/main.js"></script>
+</body>
+</html>
